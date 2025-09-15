@@ -312,9 +312,9 @@ tokenizers==0.19.1
 tokenlog==0.0.2
 toml==0.10.2
 tomlkit==0.12.0
-torch==2.6.0+cpu
-torchaudio==2.6.0+cpu
-torchvision==0.21.0+cpu
+#torch==2.6.0+cpu
+#torchaudio==2.6.0+cpu
+#torchvision==0.21.0+cpu
 tornado==6.5.1
 tqdm==4.67.1
 traitlets==5.14.3
